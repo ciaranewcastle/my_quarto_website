@@ -1,0 +1,15 @@
+/* css styles */
+/* Change heading colour */
+h1, h2, h3 {
+  color: #0066cc;
+}
+
+/* Change paragraph font size */
+p {
+  font-size: 1.1em;
+}
+
+/* Change the font across the website */
+body {
+  font-family: Arial, sans-serif;
+}
